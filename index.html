@@ -8,245 +8,378 @@
 </head>
 <body>
 
-Manifiesto Tecnoperonista // 8-Bits
-▶ LEER MANIFIESTO
-DOCTRINA PERONISTA // EDICIÓN 8-BITS
+  <!-- PORTADA 3D -->
+  <div id="cover-overlay" class="cover-overlay">
+    <div id="book-wrapper" class="book-wrapper">
+      <div class="book-3d">
+        <img src="portada-8bit.png" alt="Manifiesto Tecnoperonista // 8-Bits">
+      </div>
+    </div>
+    <button id="btn-open-book" class="btn-open-book">▶ LEER MANIFIESTO</button>
+    <p class="cover-hint">DOCTRINA PERONISTA // EDICIÓN 8-BITS</p>
+    <button id="btn-directo-arcade" class="btn-banner alt" style="margin-top: 14px;">🕹 SALTAR DIRECTO AL ARCADE</button>
+  </div>
 
+  <!-- APLICACIÓN PRINCIPAL -->
+  <div id="main-app" class="hidden-app">
 
-🕹 SALTAR DIRECTO AL ARCADE
+    <!-- BANNER SUPERIOR DE AUDIO -->
+    <div class="audio-banner">
+      <span>[ PROTOCOLO_JUSTICIALISTA // SOBERANÍA DIGITAL ]</span>
+      <div class="banner-actions">
+        <button id="btn-toggle-sc" class="btn-banner">❚❚ FRENAR MARCHA</button>
+        <a href="#arcade" class="btn-banner alt">🕹 IR AL JUEGO</a>
+      </div>
+    </div>
 
-[ PROTOCOLO_JUSTICIALISTA // SOBERANÍA DIGITAL ]
+    <div class="layout">
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <div class="brand-title">
+          TECNOPERONISMO
+          <span>MANIFIESTO // 0x00 - 0x13</span>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#inicio">• 00 // INICIO</a></li>
+            <li><a href="#doctrina-base">• 01 // DOCTRINA_BASE</a></li>
+            <li><a href="#soberania-ia">• 02 // SOBERANÍA_IA</a></li>
+            <li><a href="#trabajo-codigo">• 03 // TRABAJO_Y_CÓDIGO</a></li>
+            <li><a href="#comunidad-organizada">• 04 // COMUNIDAD_ORGANIZADA</a></li>
+            <li><a href="#arcade">• 05 // ARCADE_2D</a></li>
+            <li><a href="#autor">• 06 // AUTOR</a></li>
+          </ul>
+        </nav>
 
-❚❚ FRENAR MARCHA
-🕹 IR AL JUEGO
+        <div class="sc-panel">
+          <div class="sc-label">SONIDO SOBERANO</div>
+          <p style="font-size: 0.78rem; color: var(--texto-suave); margin-bottom: 8px;">▶ MARCHA PERONISTA 8-BIT</p>
+          <iframe id="sc-widget" width="100%" height="110" scrolling="no" frameborder="no" allow="autoplay"
+            src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/rodrigo-avendano-370104029/marcha-peronista-8-bits&color=%23e8a838&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false">
+          </iframe>
+        </div>
+      </aside>
 
-TECNOPERONISMO
-MANIFIESTO // 0x00 - 0x13
+      <!-- CONTENIDO PRINCIPAL -->
+      <main class="content">
 
-• 00 // INICIO
-• 01 // DOCTRINA_BASE
-• 02 // SOBERANÍA_IA
-• 03 // TRABAJO_Y_CÓDIGO
-• 04 // COMUNIDAD_ORGANIZADA
-• 05 // ARCADE_2D
-• 06 // AUTOR
-SONIDO SOBERANO
-▶ MARCHA PERONISTA 8-BIT
+        <!-- HERO -->
+        <section id="inicio" class="hero">
+          <div class="flag-bar">
+            <div class="flag-celeste"></div>
+            <div class="flag-blanco"><div class="flag-sol"></div></div>
+            <div class="flag-celeste"></div>
+          </div>
 
-Tecnoperonismo
-Una Política para la Soberanía Algorítmica y la Emancipación Digital
-[ RESUMEN DOCTRINARIO // 3 LÍNEAS ]
-1. Los algoritmos e inteligencias artificiales deben servir al pueblo, no a los monopolios extranjeros.
-2. Sin infraestructura de cómputo y modelos propios, no hay soberanía ni justicia social en el siglo XXI.
-3. El conocimiento, los datos y el software libre son herramientas estratégicas de emancipación nacional.
-🕹 JUGAR ARCADE 8-BITS
-📢 DIFUNDIR MANIFIESTO
-Twitter / X
-💬 WhatsApp
-📘 Facebook
-📸 Placa Stories IG
-🔗 Copiar Link
+          <h1>Tecnoperonismo</h1>
+          <h2>Una Política para la Soberanía Algorítmica y la Emancipación Digital</h2>
 
+          <div class="resumen-box" style="background: rgba(232,168,56,0.08); border: 1px solid rgba(232,168,56,0.35); padding: 14px 18px; margin: 16px 0; border-radius: 4px;">
+            <strong style="color: var(--dorado-peron); font-size: 0.85rem;">[ RESUMEN DOCTRINARIO // 3 LÍNEAS ]</strong>
+            <ol style="margin: 8px 0 0 18px; font-size: 0.92rem; line-height: 1.5;">
+              <li>Los algoritmos e inteligencias artificiales deben servir al pueblo, no a los monopolios extranjeros.</li>
+              <li>Sin infraestructura de cómputo y modelos propios, no hay soberanía ni justicia social en el siglo XXI.</li>
+              <li>El conocimiento, los datos y el software libre son herramientas estratégicas de emancipación nacional.</li>
+            </ol>
+          </div>
 
-:-++++####+++++++++++++++++++++++++++++++++++++++++++==+=
---++++++#%%%%%#%%##########%#%%%##############################################+
---+#+%#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#%%%%%%##%%#%#%%%#####%%%%%%%%%%%%%%###
-=:+++++==-:-=-------==+###++++++++++++++=+========+====+++++++++++++++++++
-#-:---::::. --:: :-----=+%@++++#@@%%%%%@@@@@@%@@@@@%@@%%%%%%%%%@%%%%%%%%%%%#%###%###%%%##%%%%%%%%%%%%%%%%%%%%
-#::::::::+.==+ ---=====%@+++#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-#-:::::-:.:+=#=.=--=-==+%@+++#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@+ @@@@@@@@@@@@@@@@@@@@@@@@
-=#-....-+:-:=+#-:+=======%@+++@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@+.:%@@@@@@@@@@@@@@@@@@@@@@@@
-#+====.=.::-..+====%@=+++#+++++++####++++++==============-:- -++++++++++++++
--#++: .:-:: =#=-==-=+%==++%%%%#%###%##########%%%%%%%%%%%%%%%%%########..-:.#############
-.+=++++-..:::-..==::::-:#==++@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@% .--:-@@@@@@@@@@@@@
--#=++++=..:=#%==++@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@= ...= %@@@@@@@@@@@@
-..=+++++-. :-+=-==@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@-=@@% .... @@@@@@@@@@@@
-::++++++=...:-..:::=--==@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#: :: .:... +@@@@@@@@@@@@
-=+++++++##+##%==:-::=--=-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@..: %@@@@@@@@@@@@
-##=+=+++####%%#+::::=+--=:@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#-...:-:.@@@@@@@@@@@@@
-+#=+++++++###++::-:=+-:-:%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#+--::-=: @@@@@@@@@@@@@
-#====.:==---:.++::::-=::=:#@@@@@@@@@@@%#+===+==#%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%#+-.+%@@@@@@@@@@@
-+==+#=:::..-=#::::=++::-.#@@@@@@@@-..+%+%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@++===-:%@@@@@@@@@@
-+#=%#+++#%%%%%#-:--=+%%:.-.@@@@@@@+:. -:@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@##+=..#%@@@@@@@@@
-+%=#@@@@@%%%%%%%%#-:---+@@::-:@@@@@@@+-:. : #@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%-... =@@@@@@@@
-+%=%#%@@@@%%%@%%%##-::--@@-.::+@@@@@#%%=::::::::=- -@@@@@@@@@@@@@@@@@@@@@@@@@@@@@###=: =#=#@@@@@@
-=#+@%#@@@@@%%#%%%%#---:-+%@-:-:+@@@@@#+##%%@@+ +%%+..=@@@@@@@@@@@@@@@@@@@@@@@@@@@@#%@%%%+==+ -@@@@@@
--+##@@@@@@@@@%%%%%%#-:-:-+%@-:::=@@@@%+=+++=+++- :--:....%@@@@@@@@@@@@@@@@@@@@@@@@@@%#%%@%%%@@@@+ +@@@@@@
-.:#@@@@@@@@@@@@@@%%%-:---+%@=::-=@@@@%--=+=--.:=-...-=:..:@@@@@@@@@@@@@@@@@@@@@@@@@@#%#%@@@%@@@@* +@@@@@@
-+@@@@@@@@@@@@@@%%%-:---+%@=:--=@@@@@-=:+=+###++#: +@@@@@@@@@@@@@@@@@@@@@@@@@@####%%@@@@@@ :@@@@@@
-. :@@@@@@@@@@@@%%%%%#-:::-+%@+:-==@@@@@- :=+##+=##====- :@@@@@@@@@@@@@@@@@@@@@@@@@%#####%@@@@@@* @@@@@
-..@@@@@@@@@@@@@@@%%#-::::+%@+::=-@@@@@@:: .---=+=====--::. @@@@@@@@@@@@@@@@@@@@@@@@@@@#######%%@@@@%..@@@@@
-:..@@@@@@@@@@@@@@@%%%-.:::+#@::=-@@@@@@@@+++++=:==---:: :: :++@@@@@@@@@@@@@@@@@@@@@@@@@#####%%@@@@%: #@@@@
---=@@@@@@@@@@@@@@@%%@=..::+#@.:-:@@@@@@@@@%#+#+------:.:. #@+@@@@@@@@@@@@@@@@@@@@@@@###%#%##%%@@@%- -@@@@
-++#@@@@@@@@@@@@@@@@%%+ .=@#+%@@@@@@@@@%==+++@--::::--@%%@@@@@@@@@%###@@@@@@@@@#%%%%%##%@@@@= .@@@@
-#@@@@@@@@@@@@@@@@%%%+=:-@@##%@%%@@@@#+==--:-::--::::::-=--=#@@@@%##+=====@@@@@@@@%%#%%%%%@%%@@@@ @@@@
-%@@@@@@@@@@@@@@@%%%%#%#%#*##+#@%###%@%#+-::---::::=++#+++==-=++=+==+#++##+###%%@%@@@@@%- %@@@
-#%%%@@@@@@@@@@@@@@%%%####%++++++#@@@##%@@@@@#=--=#%@%=--+#==--=+++++==+=+===++++++##%%%@@@@% #@@@
-%+.=#@@@@@@@@@@@@@%#######++===+#@@@@@%##=+#@@@#==+#####++#+=======#=+=+++##%@@@@@@= +--
-%.=:+@@@@@@@@@@@@%%#%#%+===+#@@@@%+%@@%++#####=-=##++==----==++++######%%@@@@@@@# + :
-#%@:-=+#@@@@@@@@@@@@%%###+++--=++=+++++#@@%#+++++==-:::=##+=-=----=+==++####%#%@@@@@@@@@@@@+.:=--@
-##@+ #++++#@@@@@@@@@@@%%#%#+++++=--=+==+#%=++++-=--:::=--+=#%%+=-----:-==+++##%%@@@@@@@@@@@@@=:=#@@@@@@@
-##@+ +++++++#%@@@@@@@@@@%@%+===++=--=++%#=+=+=---::::--+%%@%#+=---:::--===++###%@%@@@@@@@@@@@@%..%@@@@@@@@
-##+=+++++++#@@@@@@@@@@%++=+=+==:--#=::-:::::::-=++++++=--:::::---==+++%@#@@@@@@@@@@@@@@@ @@@@@@%=:
-%#+++++++#@@@@@@@#++====+#+=-:-::.::...::-==-------:::::::--==++%@#@@@@@%#@%##%@% =+%%=.
-#%#%%+++=#@@@#++++==-=+--::::::.:::::::::::::::::::--===+++@@@@@@%++#%%@@@@@= :.:=-: .==.:
-+#%%%%%= .@@@#+++=+=--==+#==-=+--:::::--=-:=::::::::::..::. :@#%%##%@@@@@@@#. =%%%@%@@@@@
-+#%%###****++= =%%++=-==+=---=++#=:==::::::::-::=-=..:::::::..... -@=@@@@@@@@@#+-:-:.+@#-@+@@@@#
-+#%##%#+++++##+==--..+==---------==#=:::-::::::::......::::::::: ::.:--=%#=+=-..-+=-=#---@#@%:@@@%.
-+#%@@++++---===+==+==#+==--====----==:---:::::::::::::::::::::---:---==+#=..:::+#- :*@@@-:=##-@@-#%@%:
-Habitamos un mundo mediado por redes neuronales, cables submarinos y extractivismo de datos. Frente al colonialismo digital de las corporaciones transnacionales, el Tecnoperonismo actualiza las Veinte Verdades para construir una infraestructura computacional libre, justa y soberana.
-# 01_DOCTRINA_BASE
-0x00 // VERDAD ILa verdadera democracia digital es aquella donde el algoritmo hace lo que el pueblo quiere y defiende un solo interés: el del pueblo.Ninguna caja negra corporativa puede estar por encima de la voluntad popular. Los modelos de inteligencia artificial que ordenan la vida pública deben ser auditables, transparentes y gobernados democráticamente.
-0x01 // VERDAD IIEl tecnoperonismo es esencialmente popular. Todo círculo cerrado de élites tecnocráticas es antipopular y, por lo tanto, no es peronista.Rechazamos el feudalismo de Silicon Valley y las aristocracias del código. El conocimiento computacional debe democratizarse desde la escuela pública hasta cada fábrica y barrio del país.
-0x02 // VERDAD IIIEl tecnoperonista trabaja para el movimiento nacional. Quien en su nombre sirve a monopolios extranjeros o intereses privados, deja de serlo.El desarrollo de software, satélites, reactores y redes neuronales tiene como único destinatario el bienestar colectivo de la Nación.
-0x03 // VERDAD IVNo existe para el tecnoperonismo más que una sola clase de personas: las que trabajan y producen valor físico o digital.Desde el obrero industrial hasta el programador y el etiquetador de datos, el trabajo humano es la única fuente legítima de riqueza. La automatización debe liberar tiempo humano, nunca descartar trabajadores.
-0x04 // VERDAD VEn la Nueva Argentina el trabajo es un derecho que crea dignidad y un deber frente a la automatización.Si las máquinas multiplican la productividad nacional, la renta tecnológica debe redistribuirse mediante reducción de la jornada laboral y fortalecimiento del salario real.
-# 02_SOBERANÍA_ALGORÍTMICA
-0x05 // VERDAD VIPara un tecnoperonista no puede haber nada mejor que otro tecnoperonista compartiendo código abierto.La solidaridad entre pares se expresa en repositorios libres, transferencia tecnológica soberana y cooperación científica entre los pueblos del Sur Global.
-0x06 // VERDAD VIINingún desarrollador debe sentirse más de lo que es, ni menos de lo que debe ser en la arquitectura nacional.Cuando un técnico se cree dueño del Estado se convierte en tecnócrata; cuando resigna la capacidad de crear tecnología propia se convierte en colonia digital.
-0x07 // VERDAD VIIIEn la acción política digital la escala de valores es: primero la Patria, después el Movimiento y luego los nodos individuales.La infraestructura crítica —energía, telecomunicaciones, centros de datos y supercomputadoras— responde primero al interés estratégico nacional.
-0x08 // VERDAD IXLa tecnología no es para nosotros un fin especulativo, sino el medio para el bien de la Patria y la felicidad de sus hijos.No queremos burbujas financieras ni cripto-timba: queremos inteligencia artificial aplicada a la medicina pública, la industria pesada, el agro inteligente y la educación.
-0x09 // VERDAD XLos dos brazos del tecnoperonismo son la Justicia Social y la Soberanía Computacional.Sin infraestructura propia de procesamiento, nube soberana y modelos entrenados en nuestra lengua y cultura, no hay independencia económica posible en el siglo XXI.
-# 03_TRABAJO_Y_CÓDIGO
-0x0A // VERDAD XIEl tecnoperonismo anhela la unidad nacional de su ecosistema científico-tecnológico, no la fragmentación.Universidades públicas, CONICET, INVAP, ARSAT y PyMEs nacionales deben operar como un sistema nervioso integrado al servicio del desarrollo industrial.
-0x0B // VERDAD XIIEn la Nueva Argentina los únicos privilegiados son los niños y el acceso universal al conocimiento.Conectividad federal de alta velocidad, hardware propio y alfabetización en ciencias de la computación garantizan igualdad de oportunidades desde la cuna.
-0x0C // VERDAD XIIIUn gobierno sin doctrina tecnológica es un cuerpo sin alma.Importar modelos de IA sin criterio nacional es importar sesgos extranjeros y dependencia cultural. La doctrina orienta qué entrenamos, con qué datos y para qué objetivos.
-0x0D // VERDAD XIVEl tecnoperonismo es una doctrina profundamente humanista: la máquina es herramienta, jamás amo del hombre.Ponemos la potencia de cálculo al servicio de la dignidad humana, preservando la creatividad, la cultura y la autodeterminación de nuestro pueblo.
-0x0E // VERDAD XVComo doctrina económica, el tecnoperonismo realiza la economía social, poniendo el capital y el cómputo al servicio de la economía nacional.Los datos generados por los argentinos son un recurso estratégico no renovable como el litio o el petróleo: su procesamiento debe dejar valor agregado en suelo argentino.
-# 04_COMUNIDAD_ORGANIZADA
-0x0F // VERDAD XVIEl tecnoperonismo quiere una Argentina socialmente justa, económicamente libre y tecnológicamente soberana.Las tres banderas históricas se actualizan frente a la cuarta revolución industrial: soberanía de datos, independencia de infraestructura y justicia distributiva en la era de la IA.
-0x10 // VERDAD XVIIConcebimos una Comunidad Organizada donde cada ciudadano participa del diseño de las herramientas públicas.La democracia participativa se potencia con plataformas estatales abiertas que permiten auditar presupuestos, planificar obras y decidir prioridades colectivas.
-0x11 // VERDAD XVIIIQueremos una juventud formada en la ciencia, la técnica y el amor a la Patria.Frente a la fuga de cerebros promovida por corporaciones extranjeras, construimos proyectos nacionales desafiantes donde el talento argentino realice su destino en su propia tierra.
-0x12 // VERDAD XIXEl Estado debe planificar estratégicamente la infraestructura digital sin burocratizar la creatividad popular.Un Estado inteligente provee energía barata, centros de cómputo soberanos y crédito productivo para que cooperativas, emprendedores e industrias escalen soluciones propias.
-0x13 // VERDAD XXMejor que prometer disrupción es realizar soberanía; mejor que importar modelos es entrenar los nuestros.La verdadera vanguardia tecnológica no se declama en conferencias extranjeras: se construye con industria nacional, ciencia propia y el pueblo adentro.
-# 05_ARCADE_SOBERANO
-📱 TIP: ¡Tocá "PANTALLA COMPLETA" para jugar en horizontal a pantalla entera!
-NIVEL: 1/4 (MACRI)
-PUNTOS: 0000
-VIDAS: ❤❤❤
+          <div class="hero-actions" style="display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0;">
+            <a href="#arcade" class="btn-banner">🕹 JUGAR ARCADE 8-BITS</a>
+            <button onclick="toggleDifusion()" class="btn-banner alt">📢 DIFUNDIR MANIFIESTO</button>
+          </div>
 
-⛶ PANTALLA COMPLETA
-↺ REINICIAR
+          <div id="panel-difusion" class="panel-difusion" style="display: none; gap: 8px; flex-wrap: wrap; margin-bottom: 18px;">
+            <button onclick="compartirX(false)" class="btn-banner">Twitter / X</button>
+            <button onclick="compartirWA(false)" class="btn-banner">💬 WhatsApp</button>
+            <button onclick="compartirFB()" class="btn-banner">📘 Facebook</button>
+            <button onclick="generarPlacaIG()" class="btn-banner">📸 Placa Stories IG</button>
+            <button onclick="copiarLink()" class="btn-banner alt">🔗 Copiar Link</button>
+          </div>
 
-"Mejor que decir es hacer, mejor que prometer es realizar." - JDP
-Iniciar
-▲
+          <div class="ascii-container">
+<pre class="ascii-art"><span class="banda-celeste">:-++***********++***********#***********##**#**********+*+*++*++*+++*++++++++*++++++++++++++++++*++*++++++==+=
+--+********+*+*+++**#%%%%%#%%##########%#%%%#####################*###########*#********#**############*******+
+--+*******#*****+***%#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#%%%%%%##%%#%#%%%#####%%%%%%%%%%%%%%###
+=:+*+*+++==-:-=-------==+##*****#*****************************++++++++++++++=+========+====+++++++++++++++++++
+#-:---::::. --:: :-----=+*%@++++#@@%%%%%@@@@@@%@@@@@%@@%%%%%%%%%@%%%%%%%%%%%#%###%###%%%##%%%%%%%%%%%%%%%%%%%%
+#*::::::::+.==*+ ---=====*%@++*+#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+*#-:::::-:.:+=#=.=--=-==+*%@*+++#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@+ *@@@@@@@@@@@@@@@@@@@@@@@@
+=#-....-+:-:=+#-:+=======*%@*+++*@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@+.:%@@@@@@@@@@@@@@@@@@@@@@@@
+*#+====**.=.::-..***+====*%@*=+++#*******++**++++*+*******####********++++++==============-:- -*++++++++++++++
+-#*+**+**: .:-:: =#*=-==-=+%*==++%%%%#%###%##########%%%%%%%%%%%%%%%%%########*************..-:.*#############
+.+*=++++*-..:::-..=*=::::-:#*==++@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@% .--:-@@@@@@@@@@@@@
+ -#=++++*=.            .:=#%*==++@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@= ...= %@@@@@@@@@@@@
+..*=+++++*-.           :-+***=-==@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*-=*@@% ... . *@@@@@@@@@@@@
+::*++++++**=..  .:-. .:::=***--==@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#:  :*: .:... +@@@@@@@@@@@@
+=**+++++++#**#*+##%==:-::=***--=-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*.       .: %@@@@@@@@@@@@</span>
+<span class="banda-blanca">*##=+=+++***####%%*#+::::=**+--=:@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#-.  ..:-:.@@@@@@@@@@@@@
++*#=+++++*++**###+**+::-:=**+-:-:%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#+--::-=: @@@@@@@@@@@@@
+*#*====.:==---:.+***+::::-**=::=:#@@@@@@@@@@@%#*+===+==*#*%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%**#*+-.+%@@@@@@@@@@@
+**+==+#=:::. .-=*#***::::=+*+::-.#@@@@@@@@*-.          .+%+%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*++===-:%@@@@@@@@@@
++#*=*%#*+++*#%%%%%*#*-:--=+%%:.-.*@@@@@@@+:.             -*:@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*##*+=..#%@@@@@@@@@
++*%=#@@@@@%%%%%%%%#**-:---+@@::-:*@@@@@@@+-:.             : #@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%**-...   =*@@@@@@@@
++*%=%#%@@@@%%%@%%%##*-::--*@@-.::+@@@@@#%%=::::::::=****-   -@@@@@@@@@@@@@@@@@@@@@@@@@@@@@###*=:    =#=#@@@@@@
+=*#+@%#@@@@@%%#%%%%#*---:-+%@-:-:+@@@@@#**+##%%@@+ +%%**+.  .=@@@@@@@@@@@@@@@@@@@@@@@@@@@@#%@%%%*+==+* -@@@@@@
+-+##@@@@@@@@@%%%%%%#*-:-:-+%@-:::=@@@@%+*=+++=+++- :--:...   .%@@@@@@@@@@@@@@@@@@@@@@@@@@%#%%@%%%@@@@+ +@@@@@@
+.:#@@@@@@@@@@@@@@%%%*-:---+%@=::-=@@@@%--=+=--.:=-...-=:.   .:*@@@@@@@@@@@@@@@@@@@@@@@@@@#%#%@@@%@@@@* +@@@@@@
+  +@@@@@@@@@@@@@@%%%*-:---+%@=:--=@@@@@-=:*+=+*#**##*++#*:    +@@@@@@@@@@@@@@@@@@@@@@@@@@####%%@@@@@@* :@@@@@@
+. :@@@@@@@@@@@@%%%%%#-:::-+%@+:-==@@@@@*- :=+##+=*##*====-   :*@@@@@@@@@@@@@@@@@@@@@@@@@%#####%@@@@@@*  *@@@@@
+. .@@@@@@@@@@@@@@@%%#-::::+%@+::=-@@@@@@:: .---=+=====--::.  @@@@@@@@@@@@@@@@@@@@@@@@@@@#######%%@@@@%. .@@@@@
+:..@@@@@@@@@@@@@@@%%%-.:::+#@*::=-@@@@@@@@+++++=:==---:: :: :++@@@@@@@@@@@@@@@@@@@@@@@@@#*#*###%%@@@@%:  #@@@@
+--=@@@@@@@@@@@@@@@%%@=..::+#@*.:-:@@@@@@@@@%#+*#+------:.:. #@*+@@@@@@@@@@@@@@@@@@@@@@@#*##%#%##%%@@@%-  -@@@@</span>
+<span class="banda-celeste">++#@@@@@@@@@@@@@@@@%%+   .=*@#***+%@@@@@@@@@%*==+++@*--::::--*@%%@@@@@@@@@%###@@@@@@@@@**#%%%%%##%@@@@=  .@@@@
+**#@@@@@@@@@@@@@@@@%%%*+=:-*@@##%@%%@@@@#+==--:-::--::::::-=--=#@@@@%##*+=====@@@@@@@@%*%#%%%%%@%%@@@@*   @@@@
+**%@@@@@@@@@@@@@@@%%%%#%#%#*##**+#@%###%@%#*+-::---::::=+*+*#**++*+==-=++=+==+#+**+**##+**###%%@%@@@@@%-  %@@@
+*#%%%@@@@@@@@@@@@@@%%%####%*++++++#@@@#*#%@@@@@#=--=#%@%*=--+#*==--=+***++++==+=+===++++++***##%%%@@@@%*  #@@@
+**%+.=#@@@@@@@@@@@@@%#######++===+*#@@@@@%#***#=+#@@@#*==+*#####*++*#**+=======#=+=+*+**+*****##%@@@@@@= +*--*
+**%*.=:+@@@@@@@@@@@@%%#%*#%****+===+**#@@@@%*+*%@@%*++***#####*=-=*##++==----==++++#**#*###*#%%@@@@@@@# +*   :
+*#%@:-*=+#@@@@@@@@@@@@%%#*##++**+--=++=+++++#@@%#**+**++++==-:::=##*+=-=----=+==++####%#%@@@@@@@@@@@@+.:*=--*@
+*##@+ #++++#@@@@@@@@@@@%%#%#++++*+=--=+==*+#%*=++++-=--:::=--+=#%%+=-----:-==++*+*##%%@@@@@@@@@@@@@=:=#@@@@@@@
+*##@+ +++++++#%@@@@@@@@@@%@%+===+**+=--=++%#=+=+=---::::--+%%@%#+=---:::--===++###%@%@@@@@@@@@@@@%..%@@@@@@@@*
+**##+=+++++**++*#@@@@@@@@@@%++=+=+***==:--#=::-:::::::-=++*++++=--:::::---==+++%@#@@@@@@@@@@@@@@@* @@@@@@%*=: 
+**%#+*++++++*******#@@@@@@@#*++====+*#+=-:*-::.::...::-==-------:::::::--==++**%@#@@@@@%*#@%##%@% **=+%%=.    
+**#%#*%%*+*********+*+=#@@@#*++++==-=***+-*-::::::.:::::::::::::::::::--===+++*@@@@@@%++#%%@@@@@= :.:=-: .==.:
++*#%%%%%*************= .@@@#*+++=+=--==**+#==-=+--:::::--=-:=::::::::::. .::.  :@#%%##%@@@@@@@#*. =%%*%@%@@@@@
++*#%%###***********++=  =%%*++=-==+=---=++#=:==::::::::-::=-=..:::::::.  ....  -@=@@@@@@@@@#+-:-:.+@#-*@+@@@@#
++*#%##%#+++++*##***+==--..**+==---------==#=:::-::::::::......::::::::: ::.:--=%#=+=-. .-+=-=#**---@#*@%:@@@%.
++**#%@@*++++**---===+==+==#*+==--====----=*=:---:::::::::::::::::::::---:---==+#=..:::+#-  :*@@@-:=##-@@-#%@%:</span></pre>
+          </div>
 
-◀
-▼
-▶
+          <p class="intro-desc">
+            Habitamos un mundo mediado por redes neuronales, cables submarinos y extractivismo de datos. Frente al colonialismo digital de las corporaciones transnacionales, el <strong>Tecnoperonismo</strong> actualiza las Veinte Verdades para construir una infraestructura computacional libre, justa y soberana.
+          </p>
+        </section>
 
-SALTAR
-CONTROLES: [◀ ▶] Moverse | [▲ ▼] Escaleras | [ESPACIO] Saltar
-NIVEL 1: ESQUIVÁ LAS REPOSERAS Y LLEGÁ AL LIBRO
-🏆 ¡SOBERANÍA DIGITAL CONQUISTADA! 🏆
-Completaste los 4 niveles y recuperaste la Patria Algorítmica.
-🐦 COMPARTIR EN X (TWITTER)
-💬 MANDAR POR WHATSAPP
-📸 DESCARGAR TARJETA HISTORIAS
+        <!-- 01_DOCTRINA_BASE -->
+        <section id="doctrina-base">
+          <h2 class="chapter-header"># 01_DOCTRINA_BASE</h2>
 
+          <div class="truth-block">
+            <span class="hex-code">0x00 // VERDAD I</span>
+            <h3 class="truth-title">La verdadera democracia digital es aquella donde el algoritmo hace lo que el pueblo quiere y defiende un solo interés: el del pueblo.</h3>
+            <p class="truth-text">Ninguna caja negra corporativa puede estar por encima de la voluntad popular. Los modelos de inteligencia artificial que ordenan la vida pública deben ser auditables, transparentes y gobernados democráticamente.</p>
+          </div>
 
-# 06_ACERCA_DEL_AUTOR
+          <div class="truth-block">
+            <span class="hex-code">0x01 // VERDAD II</span>
+            <h3 class="truth-title">El tecnoperonismo es esencialmente popular. Todo círculo cerrado de élites tecnocráticas es antipopular y, por lo tanto, no es peronista.</h3>
+            <p class="truth-text">Rechazamos el feudalismo de Silicon Valley y las aristocracias del código. El conocimiento computacional debe democratizarse desde la escuela pública hasta cada fábrica y barrio del país.</p>
+          </div>
 
+          <div class="truth-block">
+            <span class="hex-code">0x02 // VERDAD III</span>
+            <h3 class="truth-title">El tecnoperonista trabaja para el movimiento nacional. Quien en su nombre sirve a monopolios extranjeros o intereses privados, deja de serlo.</h3>
+            <p class="truth-text">El desarrollo de software, satélites, reactores y redes neuronales tiene como único destinatario el bienestar colectivo de la Nación.</p>
+          </div>
 
-[ BIO // INVESTIGACIÓN & DOCENCIA ]
-Rodrigo Avendaño
-Tesista de Ciencia Política — Universidad Nacional de Villa María (UNVM)
-Investigador enfocado en la intersección entre teoría política, filosofía de la técnica y tecnología contemporánea. Con trayectoria de más de 5 años en la práctica docente universitaria y participación como ponente en diversos congresos académicos, este proyecto propone una exploración lúdico-crítica sobre la relación entre algoritmos, autonomía cultural y transformaciones sociopolíticas.
-X (Twitter): @RodrigoNic_
-📸 Instagram: @rockitologo
+          <div class="truth-block">
+            <span class="hex-code">0x03 // VERDAD IV</span>
+            <h3 class="truth-title">No existe para el tecnoperonismo más que una sola clase de personas: las que trabajan y producen valor físico o digital.</h3>
+            <p class="truth-text">Desde el obrero industrial hasta el programador y el etiquetador de datos, el trabajo humano es la única fuente legítima de riqueza. La automatización debe liberar tiempo humano, nunca descartar trabajadores.</p>
+          </div>
 
-[ FIN DE TRANSMISIÓN // SOBERANÍA DIGITAL O DEPENDENCIA ALGORÍTMICA ]
-☀ REPÚBLICA ARGENTINA — NODO SUR ☀
+          <div class="truth-block">
+            <span class="hex-code">0x04 // VERDAD V</span>
+            <h3 class="truth-title">En la Nueva Argentina el trabajo es un derecho que crea dignidad y un deber frente a la automatización.</h3>
+            <p class="truth-text">Si las máquinas multiplican la productividad nacional, la renta tecnológica debe redistribuirse mediante reducción de la jornada laboral y fortalecimiento del salario real.</p>
+          </div>
+        </section>
 
-SEGUIME EN X
-SEGUIME EN INSTAGRAM
+        <!-- 02_SOBERANÍA_ALGORÍTMICA -->
+        <section id="soberania-ia">
+          <h2 class="chapter-header"># 02_SOBERANÍA_ALGORÍTMICA</h2>
 
+          <div class="truth-block">
+            <span class="hex-code">0x05 // VERDAD VI</span>
+            <h3 class="truth-title">Para un tecnoperonista no puede haber nada mejor que otro tecnoperonista compartiendo código abierto.</h3>
+            <p class="truth-text">La solidaridad entre pares se expresa en repositorios libres, transferencia tecnológica soberana y cooperación científica entre los pueblos del Sur Global.</p>
+          </div>
 
+          <div class="truth-block">
+            <span class="hex-code">0x06 // VERDAD VII</span>
+            <h3 class="truth-title">Ningún desarrollador debe sentirse más de lo que es, ni menos de lo que debe ser en la arquitectura nacional.</h3>
+            <p class="truth-text">Cuando un técnico se cree dueño del Estado se convierte en tecnócrata; cuando resigna la capacidad de crear tecnología propia se convierte en colonia digital.</p>
+          </div>
 
+          <div class="truth-block">
+            <span class="hex-code">0x07 // VERDAD VIII</span>
+            <h3 class="truth-title">En la acción política digital la escala de valores es: primero la Patria, después el Movimiento y luego los nodos individuales.</h3>
+            <p class="truth-text">La infraestructura crítica —energía, telecomunicaciones, centros de datos y supercomputadoras— responde primero al interés estratégico nacional.</p>
+          </div>
 
-function abrirManifiesto() {
-const cover = document.getElementById("coverOverlay");
-const app = document.getElementById("mainApp");
-cover.classList.add("opening");
-setTimeout(() => {
-cover.classList.add("fade-out");
-setTimeout(() => {
-cover.style.display = "none";
-app.classList.remove("hidden-app");
-app.classList.add("app-visible");
-if (typeof iniciarMarcha === "function") iniciarMarcha();
-}, 550);
-}, 650);
-}
-function saltarAlArcade() {
-const cover = document.getElementById("coverOverlay");
-const app = document.getElementById("mainApp");
-cover.style.display = "none";
-app.classList.remove("hidden-app");
-app.classList.add("app-visible");
-if (typeof iniciarMarcha === "function") iniciarMarcha();
-const arcade = document.getElementById("arcade-2d");
-if (arcade) arcade.scrollIntoView({ behavior: "smooth" });
-}
-function toggleDifusion() {
-const panel = document.getElementById("panelDifusion");
-if (panel) panel.classList.toggle("visible");
-}
-function compartirX(victoria) {
-const texto = victoria
-? "¡Conquisté la Soberanía Digital en el Arcade 8-Bits del Manifiesto Tecnoperonista! 🇦🇷🕹️ Leelo y jugalo acá:"
-: "Tecnoperonismo: Una Política para la Soberanía Algorítmica y la Emancipación Digital 🇦🇷⚡ Leé las 20 Verdades y jugá el Arcade 8-Bits:";
-const url = encodeURIComponent(window.location.href);
-window.open(https://twitter.com{encodeURIComponent(texto)}&url=${url}, "_blank");
-}
-function compartirWA(victoria) {
-const texto = victoria
-? "¡Conquisté la Soberanía Digital en el Arcade 8-Bits del Manifiesto Tecnoperonista! 🇦🇷🕹️ " + window.location.href
-: "Mirá el Manifiesto Tecnoperonista 8-Bits (20 Verdades + Juego Arcade): " + window.location.href;
-window.open(https://whatsapp.com{encodeURIComponent(texto)}, "_blank");
-}
-function compartirFB() {
-const url = encodeURIComponent(window.location.href);
-window.open(https://facebook.com{url}, "_blank");
-}
-function copiarLink() {
-navigator.clipboard.writeText(window.location.href).then(() => {
-alert("¡Link copiado al portapapeles, compañero!");
-});
-}
-function generarPlacaIG() {
-const c = document.createElement("canvas");
-c.width = 1080;
-c.height = 1920;
-const ctx = c.getContext("2d");
-ctx.fillStyle = "#14110f";
-ctx.fillRect(0, 0, 1080, 1920);
-ctx.fillStyle = "#6ab7d6";
-ctx.fillRect(0, 0, 1080, 60);
-ctx.fillRect(0, 1860, 1080, 60);
-ctx.strokeStyle = "#e8a838";
-ctx.lineWidth = 8;
-ctx.strokeRect(60, 120, 960, 1680);
-ctx.fillStyle = "#e8a838";
-ctx.font = "bold 42px Courier New";
-ctx.textAlign = "center";
-ctx.fillText("MANIFIESTO TECNOPERONISTA // 8-BITS", 540, 260);
-ctx.fillStyle = "#f2ebe1";
-ctx.font = "bold 64px Courier New";
-ctx.fillText("SOBERANÍA DIGITAL", 540, 420);
-ctx.fillText("O DEPENDENCIA", 540, 500);
-ctx.fillText("ALGORÍTMICA", 540, 580);
-ctx.fillStyle = "#6ab7d6";
-ctx.font = "bold 36px Courier New";
-ctx.fillText("20 VERDADES + ARCADE 2D", 540, 740);
-ctx.fillStyle = "#b8afa6";
-ctx.font = "32px Courier New";
-ctx.fillText("rodrigonicc.github.io/Tecnoperonismo", 540, 1660);
-const a = document.createElement("a");
-a.download = "tecnoperonismo-story.png";
-a.href = c.toDataURL("image/png");
-a.click();
-}
+          <div class="truth-block">
+            <span class="hex-code">0x08 // VERDAD IX</span>
+            <h3 class="truth-title">La tecnología no es para nosotros un fin especulativo, sino el medio para el bien de la Patria y la felicidad de sus hijos.</h3>
+            <p class="truth-text">No queremos burbujas financieras ni cripto-timba: queremos inteligencia artificial aplicada a la medicina pública, la industria pesada, el agro inteligente y la educación.</p>
+          </div>
 
+          <div class="truth-block">
+            <span class="hex-code">0x09 // VERDAD X</span>
+            <h3 class="truth-title">Los dos brazos del tecnoperonismo son la Justicia Social y la Soberanía Computacional.</h3>
+            <p class="truth-text">Sin infraestructura propia de procesamiento, nube soberana y modelos entrenados en nuestra lengua y cultura, no hay independencia económica posible en el siglo XXI.</p>
+          </div>
+        </section>
 
+        <!-- 03_TRABAJO_Y_CÓDIGO -->
+        <section id="trabajo-codigo">
+          <h2 class="chapter-header"># 03_TRABAJO_Y_CÓDIGO</h2>
+
+          <div class="truth-block">
+            <span class="hex-code">0x0A // VERDAD XI</span>
+            <h3 class="truth-title">El tecnoperonismo anhela la unidad nacional de su ecosistema científico-tecnológico, no la fragmentación.</h3>
+            <p class="truth-text">Universidades públicas, CONICET, INVAP, ARSAT y PyMEs nacionales deben operar como un sistema nervioso integrado al servicio del desarrollo industrial.</p>
+          </div>
+
+          <div class="truth-block">
+            <span class="hex-code">0x0B // VERDAD XII</span>
+            <h3 class="truth-title">En la Nueva Argentina los únicos privilegiados son los niños y el acceso universal al conocimiento.</h3>
+            <p class="truth-text">Conectividad federal de alta velocidad, hardware propio y alfabetización en ciencias de la computación garantizan igualdad de oportunidades desde la cuna.</p>
+          </div>
+
+          <div class="truth-block">
+            <span class="hex-code">0x0C // VERDAD XIII</span>
+            <h3 class="truth-title">Un gobierno sin doctrina tecnológica es un cuerpo sin alma.</h3>
+            <p class="truth-text">Importar modelos de IA sin criterio nacional es importar sesgos extranjeros y dependencia cultural. La doctrina orienta qué entrenamos, con qué datos y para qué objetivos.</p>
+          </div>
+
+          <div class="truth-block">
+            <span class="hex-code">0x0D // VERDAD XIV</span>
+            <h3 class="truth-title">El tecnoperonismo es una doctrina profundamente humanista: la máquina es herramienta, jamás amo del hombre.</h3>
+            <p class="truth-text">Ponemos la potencia de cálculo al servicio de la dignidad humana, preservando la creatividad, la cultura y la autodeterminación de nuestro pueblo.</p>
+          </div>
+
+          <div class="truth-block">
+            <span class="hex-code">0x0E // VERDAD XV</span>
+            <h3 class="truth-title">Como doctrina económica, el tecnoperonismo realiza la economía social, poniendo el capital y el cómputo al servicio de la economía nacional.</h3>
+            <p class="truth-text">Los datos generados por los argentinos son un recurso estratégico no renovable como el litio o el petróleo: su procesamiento debe dejar valor agregado en suelo argentino.</p>
+          </div>
+        </section>
+
+        <!-- 04_COMUNIDAD_ORGANIZADA -->
+        <section id="comunidad-organizada">
+          <h2 class="chapter-header"># 04_COMUNIDAD_ORGANIZADA</h2>
+
+          <div class="truth-block">
+            <span class="hex-code">0x0F // VERDAD XVI</span>
+            <h3 class="truth-title">El tecnoperonismo quiere una Argentina socialmente justa, económicamente libre y tecnológicamente soberana.</h3>
+            <p class="truth-text">Las tres banderas históricas se actualizan frente a la cuarta revolución industrial: soberanía de datos, independencia de infraestructura y justicia distributiva en la era de la IA.</p>
+          </div>
+
+          <div class="truth-block">
+            <span class="hex-code">0x10 // VERDAD XVII</span>
+            <h3 class="truth-title">Concebimos una Comunidad Organizada donde cada ciudadano participa del diseño de las herramientas públicas.</h3>
+            <p class="truth-text">La democracia participativa se potencia con plataformas estatales abiertas que permiten auditar presupuestos, planificar obras y decidir prioridades colectivas.</p>
+          </div>
+
+          <div class="truth-block">
+            <span class="hex-code">0x11 // VERDAD XVIII</span>
+            <h3 class="truth-title">Queremos una juventud formada en la ciencia, la técnica y el amor a la Patria.</h3>
+            <p class="truth-text">Frente a la fuga de cerebros promovida por corporaciones extranjeras, construimos proyectos nacionales desafiantes donde el talento argentino realice su destino en su propia tierra.</p>
+          </div>
+
+          <div class="truth-block">
+            <span class="hex-code">0x12 // VERDAD XIX</span>
+            <h3 class="truth-title">El Estado debe planificar estratégicamente la infraestructura digital sin burocratizar la creatividad popular.</h3>
+            <p class="truth-text">Un Estado inteligente provee energía barata, centros de cómputo soberanos y crédito productivo para que cooperativas, emprendedores e industrias escalen soluciones propias.</p>
+          </div>
+
+          <div class="truth-block">
+            <span class="hex-code">0x13 // VERDAD XX</span>
+            <h3 class="truth-title">Mejor que prometer disrupción es realizar soberanía; mejor que importar modelos es entrenar los nuestros.</h3>
+            <p class="truth-text">La verdadera vanguardia tecnológica no se declama en conferencias extranjeras: se construye con industria nacional, ciencia propia y el pueblo adentro.</p>
+          </div>
+        </section>
+
+        <!-- 05_ARCADE_SOBERANO -->
+        <section id="arcade">
+          <h2 class="chapter-header"># 05_ARCADE_SOBERANO</h2>
+          <p class="rotate-hint" style="font-size: 0.85rem; color: var(--dorado-peron); margin-bottom: 10px;">
+            📱 TIP: ¡Tocá "PANTALLA COMPLETA" para jugar a pantalla entera!
+          </p>
+
+          <div id="arcade-box" class="arcade-box">
+            <div class="arcade-hud">
+              <div class="hud-stat">NIVEL: <span id="hud-level">1/4 (MACRI)</span></div>
+              <div class="hud-stat">PUNTOS: <span id="hud-score">0000</span></div>
+              <div class="hud-stat">VIDAS: <span id="hud-lives">❤❤❤</span></div>
+              <div style="display: flex; gap: 8px;">
+                <button id="btn-fullscreen-arcade" class="btn-fullscreen-arcade">⛶ PANTALLA COMPLETA</button>
+                <button class="btn-fullscreen-arcade" onclick="reiniciarJuego()">↺ REINICIAR</button>
+              </div>
+            </div>
+
+            <div class="canvas-wrap" style="position: relative;">
+              <canvas id="gameCanvas" width="760" height="520"></canvas>
+
+              <div id="pantalla-inicio" style="position: absolute; inset: 0; background: rgba(10,16,24,0.88); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 20px; z-index: 5;">
+                <p style="color: var(--dorado-peron); font-style: italic; margin-bottom: 16px; max-width: 520px;">"Mejor que decir es hacer, mejor que prometer es realizar." - JDP</p>
+                <button id="btn-iniciar" class="btn-open-book" onclick="iniciarJuego()">Iniciar</button>
+              </div>
+
+              <div id="nivel-cartel" style="display: none; position: absolute; inset: 0; background: rgba(10,16,24,0.82); align-items: center; justify-content: center; text-align: center; z-index: 6; font-size: 1.4rem; color: var(--dorado-peron); font-weight: bold;"></div>
+            </div>
+
+            <div class="arcade-controls">
+              <div class="touch-pad">
+                <div class="dpad">
+                  <div></div>
+                  <button class="t-btn" data-key="ArrowUp">▲</button>
+                  <div></div>
+                  <button class="t-btn" data-key="ArrowLeft">◀</button>
+                  <button class="t-btn" data-key="ArrowDown">▼</button>
+                  <button class="t-btn" data-key="ArrowRight">▶</button>
+                </div>
+                <button class="t-jump" data-key="Space">SALTAR</button>
+              </div>
+              <p class="controls-legend" style="font-size: 0.8rem; color: var(--texto-suave); margin-top: 8px;">
+                CONTROLES: [◀ ▶] Moverse | [▲ ▼] Escaleras | [ESPACIO] Saltar
+              </p>
+              <p id="subtitulo-movil" class="subtitulo-movil" style="font-size: 0.85rem; color: var(--celeste-calido); margin-top: 6px;"></p>
+              <div id="hud-msg" style="color: var(--sol-dorado); font-weight: bold; font-size: 0.85rem; margin-top: 6px;">NIVEL 1: ESQUIVÁ LAS REPOSERAS Y LLEGÁ AL LIBRO</div>
+            </div>
+
+            <div id="victoria-share-box" class="victoria-share-box" style="display: none; margin-top: 16px; padding: 16px; border: 2px solid var(--dorado-peron); background: rgba(232,168,56,0.1); text-align: center;">
+              <h3 style="color: var(--dorado-peron); margin-bottom: 8px;">🏆 ¡SOBERANÍA DIGITAL CONQUISTADA! 🏆</h3>
+              <p id="victoria-score-text" style="margin-bottom: 12px;">Completaste los 4 niveles y recuperaste la Patria Algorítmica.</p>
+              <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+                <button onclick="compartirX(true)" class="btn-banner">🐦 COMPARTIR EN X (TWITTER)</button>
+                <button onclick="compartirWA(true)" class="btn-banner">💬 MANDAR POR WHATSAPP</button>
+                <button onclick="generarPlacaIG()" class="btn-banner alt">📸 DESCARGAR TARJETA HISTORIAS</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 06_ACERCA_DEL_AUTOR -->
+        <section id="autor">
+          <h2 class="chapter-header"># 06_ACERCA_DEL_AUTOR</h2>
+          <div class="truth-block">
+            <span class="hex-code">[ BIO // INVESTIGACIÓN &amp; DOCENCIA ]</span>
+            <h3 class="truth-title">Rodrigo Avendaño</h3>
+            <p class="truth-text"><strong>Tesista de Ciencia Política — Universidad Nacional de Villa María (UNVM)</strong></p>
+            <p class="truth-text" style="margin-top: 8px;">
+              Investigador enfocado en la intersección entre teoría política, filosofía de la técnica y tecnología contemporánea. Con trayectoria de más de 5 años en la práctica docente universitaria y participación como ponente en diversos congresos académicos, este proyecto propone una exploración lúdico-crítica sobre la relación entre algoritmos, autonomía cultural y transformaciones sociopolíticas.
+            </p>
+            <p class="truth-text" style="margin-top: 10px;">
+              X (Twitter): <a href="https://x.com/RodrigoNic_" target="_blank" rel="noopener" style="color: var(--celeste-calido);">@RodrigoNic_</a><br>
+              📸 Instagram: <a href="https://instagram.com/rockitologo" target="_blank" rel="noopener" style="color: var(--celeste-calido);">@rockitologo</a>
+            </p>
+          </div>
+        </section>
+
+        <footer style="margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.12); text-align: center; font-size: 0.82rem; color: var(--texto-suave);">
+          <p>[ FIN DE TRANSMISIÓN // SOBERANÍA DIGITAL O DEPENDENCIA ALGORÍTMICA ]</p>
+          <p style="margin: 6px 0; color: var(--dorado-peron);">☀ REPÚBLICA ARGENTINA — NODO SUR ☀</p>
+          <div class="footer-social" style="margin-top: 10px; display: flex; gap: 12px; justify-content: center;">
+            <a href="https://x.com/RodrigoNic_" target="_blank" rel="noopener" class="btn-banner">SEGUIME EN X</a>
+            <a href="https://instagram.com/rockitologo" target="_blank" rel="noopener" class="btn-banner alt">SEGUIME EN INSTAGRAM</a>
+          </div>
+        </footer>
+
+      </main>
+    </div>
+  </div>
+
+  <script src="juego.js"></script>
+</body>
+</html>

@@ -70,12 +70,7 @@ return window.innerWidth <= 900 || ('ontouchstart' in window && navigator.maxTou
 function actualizarOrientacionForzada() {
 const box = document.getElementById('arcade-box');
 if (!box) return;
-const esPortrait = window.innerHeight > window.innerWidth;
-if (arcadeEnFullscreen && esCelularOTablet() && esPortrait) {
-box.classList.add('forzar-rotacion');
-} else {
 box.classList.remove('forzar-rotacion');
-}
 }
 async function entrarPantallaCompletaArcade() {
 const box = document.getElementById('arcade-box');
@@ -94,7 +89,7 @@ await box.webkitRequestFullscreen();
 } catch (e) {}
 try {
 if (screen.orientation && screen.orientation.lock) {
-await screen.orientation.lock('landscape');
+await screen.orientation.lock('portrait');
 }
 } catch (e) {}
 actualizarOrientacionForzada();

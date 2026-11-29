@@ -1,4 +1,4 @@
-/* =========================================================
+﻿/* =========================================================
 TECNOPERONISMO // ESTILOS CYBER-UNDERGROUND + LIBRO 3D
 ========================================================= */
 :root {
@@ -10,7 +10,7 @@ TECNOPERONISMO // ESTILOS CYBER-UNDERGROUND + LIBRO 3D
 --sol-dorado: #e8a838;
 --borde-sutil: #332c27;
 }
-• {
+â€¢ {
 box-sizing: border-box;
 margin: 0;
 padding: 0;
@@ -26,7 +26,7 @@ overflow-x: hidden;
 }
 /* =========================================================
 VISTA 1: PORTADA DEL LIBRO 3D (EXCLUSIVA AL INICIAR)
-========================================================= /
+========================================================= */
 .cover-overlay {
 position: fixed;
 inset: 0;
@@ -112,9 +112,9 @@ color: var(--texto-secundario);
 text-align: center;
 letter-spacing: 0.05em;
 }
-/ =========================================================
+/* =========================================================
 VISTA 2: CONTENIDO PRINCIPAL (OCULTO HASTA ABRIR LIBRO)
-========================================================= /
+========================================================= */
 .hidden-app {
 display: none !important;
 }
@@ -126,7 +126,7 @@ animation: appFadeIn 0.6s ease forwards;
 from { opacity: 0; }
 to { opacity: 1; }
 }
-/ Barra superior /
+/* Barra superior */
 .audio-banner {
 background: #1f1a16;
 border-bottom: 1px solid var(--sol-dorado);
@@ -166,7 +166,7 @@ background: var(--celeste-calido);
 .btn-banner:hover {
 opacity: 0.88;
 }
-/ Layout principal /
+/* Layout principal */
 .layout {
 display: grid;
 grid-template-columns: 270px 1fr;
@@ -348,8 +348,8 @@ font-size: 0.92rem;
 .truth-text strong {
 color: var(--blanco-crema);
 }
-/ =========================================================
-ARCADE 2D + CONTROLES TÁCTILES + PANTALLA COMPLETA MÓVIL
+/* =========================================================
+ARCADE 2D + CONTROLES TÃCTILES + PANTALLA COMPLETA MÃ“VIL
 ========================================================= */
 .arcade-box {
 position: relative;
@@ -483,8 +483,8 @@ transform: translateY(2px);
 box-shadow: 0 1px 0 #7a5210;
 }
 /* =========================================================
-MODO PANTALLA COMPLETA + LANDSCAPE AUTOMÁTICO EN MÓVIL
-========================================================= /
+MODO PANTALLA COMPLETA + LANDSCAPE AUTOMÃTICO EN MÃ“VIL
+========================================================= */
 body.juego-fullscreen-activo {
 overflow: hidden !important;
 position: fixed;
@@ -728,7 +728,7 @@ display: block !important;
 display: block !important;
 }
 }
-/ ---------- CARTEL ORIENTACIÓN Y SUBTÍTULO MÓVIL ---------- /
+/* ---------- CARTEL ORIENTACIÃ“N Y SUBTÃTULO MÃ“VIL ---------- */
 .rotate-hint {
 display: none;
 background: rgba(232, 168, 56, 0.12);
@@ -774,7 +774,7 @@ margin-right: 0.4rem;
 display: block;
 }
 }
-/ ---------- CARTEL DE NIVEL ---------- /
+/* ---------- CARTEL DE NIVEL ---------- */
 .nivel-cartel {
 position: absolute;
 top: 50%; left: 50%;
@@ -796,7 +796,7 @@ white-space: pre-line;
 .nivel-cartel.visible {
 opacity: 1;
 }
-/ ---------- PANTALLA INICIAL: ACCESO DIRECTO ---------- /
+/* ---------- PANTALLA INICIAL: ACCESO DIRECTO ---------- */
 .portada-directo {
 position: absolute;
 bottom: 2rem;
@@ -822,7 +822,7 @@ background: var(--sol, #e8a838);
 color: #14110f;
 border-style: solid;
 }
-/ ---------- RESUMEN EJECUTIVO ---------- */
+/* ---------- RESUMEN EJECUTIVO ---------- */
 .resumen-ejecutivo {
 background: #100d0b;
 border: 2px solid var(--sol, #e8a838);
@@ -982,7 +982,7 @@ border-color: var(--celeste, #6ab7d6);
 .btn-micro-share:active {
 transform: scale(0.96);
 }
-/ ---------- CAJA VICTORIA / VIRALIZACIÓN ARCADE ---------- /
+/* ---------- CAJA VICTORIA / VIRALIZACIÃ“N ARCADE ---------- */
 .victoria-share-box {
 display: none;
 margin-top: 1.2rem;
@@ -1053,7 +1053,7 @@ transition: transform 0.15s, background 0.2s;
 background: var(--celeste, #6ab7d6);
 color: #fff;
 }
-/ ---------- SECCIÓN ABOUT ME / AUTOR ---------- */
+/* ---------- SECCIÃ“N ABOUT ME / AUTOR ---------- */
 .autor-seccion {
 margin-top: 3.5rem;
 }
