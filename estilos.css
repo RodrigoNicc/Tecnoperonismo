@@ -34,8 +34,8 @@ VISTA 1: PORTADA DEL LIBRO 3D (EXCLUSIVA AL INICIAR)
 .cover-overlay {
 position: fixed;
 inset: 0;
-width: 100vw;
-height: 100vh;
+width: 100%;
+height: 100dvh;
 background-color: #0d0b09;
 background-image: radial-gradient(circle at center, #1e1812 0%, #090706 100%);
 display: flex;
@@ -340,6 +340,13 @@ margin-bottom: 0.5rem;
 border: 1px solid rgba(106, 183, 214, 0.35);
 }
 .truth-title {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+.truth-text {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
 font-weight: bold;
 color: var(--blanco-crema);
 font-size: 1.02rem;
@@ -568,9 +575,10 @@ border-width: 2px;
 @media (max-width: 900px) and (orientation: portrait) {
   .arcade-box.modo-fullscreen canvas#gameCanvas {
     width: 100% !important;
-    height: 100% !important;
-    aspect-ratio: auto !important;
-    object-fit: fill !important;
+    height: auto !important;
+    max-height: 62dvh !important;
+    aspect-ratio: 760 / 520 !important;
+    object-fit: contain !important;
   }
   .arcade-box.modo-fullscreen .touch-pad {
     position: relative !important;
